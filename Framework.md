@@ -1,5 +1,1 @@
-[[ .NET Framework ]]
-
-[[ .NET Core ]]
-
-[[ Etc ]]
+[[ .NET ]]
