@@ -1,6 +1,4 @@
-[[ .NET Framework ]]
-
-[[ .NET Core ]]
+[[ Framework ]]
 
 [[ WinForm ]]
 
