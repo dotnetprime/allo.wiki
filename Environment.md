@@ -3,3 +3,5 @@
 [[ SCM ]]
 
 [[ Automation ]]
+
+[[ Platform ]]
